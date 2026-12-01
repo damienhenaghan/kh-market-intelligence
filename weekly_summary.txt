@@ -1,42 +1,65 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-11-29
+Run date: 2026-12-01
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 652 (down from 656 last week, change of 4).
-Freehold listings: 328 (down from 660 last week).
+Active listings: 646 (down from 652 last week, change of 6).
+Freehold listings: 327 (down from 328 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 84 Kirimoko Crescent, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Ray White - Wanaka | Tenure: 
-  + 19 Burdon Loop, Lake Hawea, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Tenure: Freehold
-  + 4 Tuohy Lane, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Tenure: Freehold
+  +  Pembroke Heights Stage 3, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Tenure: Freehold
+  + 10 Kyeburn Street, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Colliers - Wanaka | Tenure: 
+  + 16 Kahiwi Drive, LOWER SHOTOVER, Queenstown, Central Otago / Lakes District | Negotiation | WHITEFOX - Queenstown-Lakes | Tenure: 
+  + 80 Halliday Road, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Stewart Real Estate | Tenure: Freehold
+  + 19 McKenzies Shute, Jacks Point, Queenstown, Central Otago / Lakes District | Deadline Sale | NZSIR - Queenstown | Tenure: Freehold
+  + 5 Drift Bay Road, Drift Bay, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Queenstown | Tenure: Freehold
+  + 2 Cunninghams Drive, Jacks Point, Queenstown, Central Otago / Lakes District | $2,200,000 (Fixed Price) | Stroud - Queenstown Lakes | Tenure: 
+  + 110 West Meadows Drive, Wanaka, Wanaka, Central Otago / Lakes District | $2,990,000 (Fixed Price) | Bayleys - Wanaka | Tenure: Freehold
+  + 22 Headley Drive, Lower Shotover, Queenstown, Central Otago / Lakes District | Deadline Sale | Evolv Property | Tenure: Freehold
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - Unit 613/379 Frankton Road, Queenstown Central, Queenstown, Central Otago / Lakes District | Negotiation | IQNZ | Was on market 43 days
-  - Lot/Lot 120, Stage 3 Pembroke Heights , Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 17 days
-  - 17 Double Cone Road, Jacks Point, Queenstown, Central Otago / Lakes District | $1,850,000 (Code 13) | Walker & Co | Was on market 39 days
-  - 1, 3 & 5 Keble Lane, Lower Shotover, Queenstown, Central Otago / Lakes District | Deadline Sale | Walker & Co | Was on market 24 days
-  - 16 Kahiwi Drive, LOWER SHOTOVER, Queenstown, Central Otago / Lakes District | Negotiation | WHITEFOX - Queenstown-Lakes | Was on market 30 days
-  - 15 Ellesmere Avenue, Jacks Point, Queenstown, Central Otago / Lakes District | $2,550,000 (Code 13) | Walker & Co | Was on market 81 days
-  - 25B Vancouver Drive, Queenstown Hill, Queenstown, Central Otago / Lakes District | $2,980,000 (Asking Price) | Ray White - Queenstown | Was on market 744 days
+  - 6 Crawford Place, Walnut Grove, Lake Hayes Estate, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 167 days
+  - 48 Lindis Road, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Tall Poppy | Was on market 19 days
+  - 5A O'Learys Paddock, Sunshine Bay, Queenstown, Central Otago / Lakes District | Deadline Sale | Harcourts - Queenstown | Was on market 23 days
+  - 56C Tenby Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Ray White - Wanaka | Was on market 31 days
+  -  80 Kawarau Heights Boulevard , Dalefield/Wakatipu Basin, Queenstown, Central Otago / Lakes District | $5,175,000 (Fixed Price) | Kawarau Heights | Was on market 12 days
+  - 13 Richardson Street, Glenorchy, Queenstown, Central Otago / Lakes District | Deadline Sale | Ray White - Queenstown | Was on market 6 days
+  - 13 Meadowbrook Place, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | NZSIR - Wanaka | Was on market 41 days
+  - 8 Sawdon Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Ray White - Wanaka | Was on market 37 days
+  - 6 Risinghurst Terrace, Lower Shotover, Queenstown, Central Otago / Lakes District | Negotiation | Ray White - Queenstown | Was on market 41 days
+  - 2B Lansdown Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 39 days
+  - 17 Carlin Creek Drive, Drift Bay, Queenstown, Central Otago / Lakes District | Negotiation | Professionals - Queenstown | Was on market 128 days
+  - 30 Mill Farm Lane, Arrowtown, Queenstown, Central Otago / Lakes District | Negotiation | Millbrook Realty | Was on market 299 days
+  - 261 Beacon Point Road, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | NZSIR - Wanaka | Was on market 100 days
+  - 88 Ferry Hill Drive, Lower Shotover, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Queenstown | Was on market 27 days
+  - 34 Old Racecourse Road, Albert Town, Wanaka, Central Otago / Lakes District | Negotiation | Aspire Realty | Was on market 30 days
 
 PRICE REDUCTIONS
 ----------------------------------------
-  No price reductions this week.
+  v 337 Beacon Point Road, Wanaka, Wanaka, Central Otago / Lakes District | $4,995,000 -> $4,895,000 | Down 2.0% | Aspire Realty | DOM: 264 days
+
+PRICE INCREASES
+----------------------------------------
+  ^ 8 Fishermans Lane, Mount Creighton, Queenstown, Central Otago / Lakes District | $2,750,000 -> $2,950,000 | Up 7.3% | RealEstate Me
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 31 Matheson Crescent, Albert Town, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Wanaka | Price: Negotiation
-  ! 5 Torridon Court, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Deadline Sale
-  ! 38 Hunter Crescent, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Harcourts - Wanaka | Price: $2,495,000 (Fixed Price)
-  ! 8 Tiffany Lane, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Berry Real Estate | Price: $3,600,000 (Asking Price)
-  ! 80 Toka Road, Dalefield, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Bayleys - Queenstown | Price: $3,495,000 (Fixed Price)
+  ! 98 Jacks Point Rise, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Colliers - Queenstown | Price: $3,275,000 (Fixed Price)
+  ! 2 Preston Drive, Arrowtown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Walker & Co | Price: $2,595,000 (Code 13)
+  ! 14 Kahiwi Drive, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | NZSIR - Queenstown | Price: Negotiation
+  ! 10 Chalmers Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Berry Real Estate | Price: Negotiation
+  ! 7 Tuke Lane, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Wanaka | Price: Negotiation
+  ! 2/495 Frankton Road, Queenstown Central, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | One Agency - The Property Specialists | Price: $1,295,000 (Code 13)
+  ! 63A West Meadows Drive, WANAKA, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | WHITEFOX - Queenstown-Lakes | Price: Negotiation
+  ! 9 Soudley Court, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Negotiation
+  ! 14 Hicks Road, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Colliers - Queenstown | Price: $2,095,000 (Fixed Price)
+  ! 29-37 Tailrace Rise, Arthurs Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | IQNZ | Price: $575,000 (Code 13)
 
 ============================================================
-Comparison: 2026-11-28 vs 2026-11-29
+Comparison: 2026-11-29 vs 2026-12-01
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
