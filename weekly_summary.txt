@@ -1,41 +1,65 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-06
+Run date: 2026-12-08
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 644 (down from 646 last week, change of 2).
-Freehold listings: 324 (down from 647 last week).
+Active listings: 637 (down from 644 last week, change of 7).
+Freehold listings: 323 (down from 324 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 23 Little Owl Loop, Jacks Point, Queenstown, Central Otago / Lakes District | $2,200,000 (Asking Price) | Titanium Property Developments | Tenure: Freehold
-  + 58 Little Owl Loop, Jacks Point, Queenstown, Central Otago / Lakes District | $2,025,000 (Asking Price) | Titanium Property Developments | Tenure: Freehold
+  + 6 Fishermans Lane, Closeburn, Queenstown, Central Otago / Lakes District | Negotiation | Colliers - Queenstown | Tenure: 
+  + 96 Rob Roy Lane, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Prime Wanaka - Wanaka | Tenure: 
+  + 5 Mills Road, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Tenure: Freehold
+  + 36 Highview Terrace, Queenstown, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Tenure: Freehold
+  + 35 Old School Road, Lower Shotover, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Tenure: Freehold
+  + 56 Stonehenge Road, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Harcourts - Wanaka | Tenure: 
+  + 1 Carrickmore Crescent, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Bayleys - Wanaka | Tenure: Freehold
+  + 7 Gala Burn Lane, The Croft, Arrowtown, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Arrowtown | Tenure: Freehold
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 127 Flyer View Lane, Kingston, Queenstown, Central Otago / Lakes District | Negotiation | Professionals - Queenstown | Was on market 157 days
-  - 7 Onyx Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Colliers - Wanaka | Was on market 29 days
-  - 53 Avalon Station Drive, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Bayleys - Wanaka | Was on market 39 days
-  - (Lot 2) 71 Devon Street, Arrowtown, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Arrowtown | Was on market 33 days
+  - 6 Woolshed Road, Jacks Point, Queenstown, Central Otago / Lakes District | Negotiation | REMAX Revolution | Was on market 104 days
+  - 21 Hewson Crescent, Lake Hawea, Wanaka, Central Otago / Lakes District | Negotiation | Colliers - Wanaka | Was on market 104 days
+  - 14 Woods Lane, Queenstown Central, Queenstown, Central Otago / Lakes District | $2,395,000 (Asking Price) | IQNZ | Was on market 278 days
+  - 13/22 Hallenstein Street, Queenstown, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 172 days
+  - 40 Quill Street, Lake Hayes Estate, Queenstown, Central Otago / Lakes District | Auction | Bayleys - Queenstown | Was on market 31 days
+  - Lots 3 and 4, Luggate Cromwell Road, Luggate, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 290 days
+  - 7A Wilkin Road, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Bayleys - Wanaka | Was on market 26 days
+  - 1A Ashgrove Lane, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 75 days
+  - 11 Whio Crescent, Wanaka, Wanaka, Central Otago / Lakes District | $2,380,000 (Asking Price) | Ray White - Wanaka | Was on market 44 days
+  - 76B Panorama Terrace, Queenstown, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 31 days
+  - 50 Cornwall Street, Kingston, Queenstown, Central Otago / Lakes District | Auction | Professionals - Queenstown | Was on market 24 days
+  - 98 Spur Ridge Rise, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | Auction | Bayleys - Queenstown | Was on market 28 days
+  - 24/70 Robins Road, Queenstown, Queenstown, Central Otago / Lakes District | Auction | Bayleys - Queenstown | Was on market 27 days
+  - 52 Rowe Drive, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | Auction | Bayleys - Queenstown | Was on market 31 days
+  - 9 Soudley Court, Jacks Point, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 65 days
 
 PRICE REDUCTIONS
 ----------------------------------------
-  No price reductions this week.
+  v 58 Marina Drive, Frankton, Queenstown, Central Otago / Lakes District | $1,800,000 -> $1,700,000 | Down 5.6% | Walker & Co | DOM: 22 days
+  v 110/4 Lake Avenue, Frankton, Queenstown, Central Otago / Lakes District | $495,000 -> $475,000 | Down 4.0% | Tall Poppy | DOM: 14 days
+  v 21 Marjon Drive, Wanaka, Wanaka, Central Otago / Lakes District | $2,120,000 -> $2,070,000 | Down 2.4% | Ray White - Wanaka | DOM: 40 days
+  v 7 Bretby Court, Jacks Point, Queenstown, Central Otago / Lakes District | $2,120,000 -> $2,080,000 | Down 1.9% | Harcourts - Queenstown | DOM: 60 days
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 11 Ernies Way, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
-  ! 12 Kawarau Heights Boulevard , Lake Hayes, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Kawarau Heights | Price: $3,250,000 (Fixed Price)
-  ! 37 Jones Avenue, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Weka Legal and Real Estate | Price: $1,650,000 (Code 13)
-  ! 2 Brodie Avenue, Arrowtown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Walker & Co | Price: $2,995,000 (Code 13)
-  ! 98 Gorge Road, Te Pā Tāhuna, Queenstown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Negotiation
-  ! 70 Mount Alfred Ridge, Glenorchy, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Luxury Real Estate | Price: Negotiation
-  ! 57 Arrowtown-Lake Hayes Road, Lake Hayes, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Deadline Sale
-  ! 19 Burdon Loop, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
+  ! 65 Infinity Drive, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | LJ Hooker - Wanaka | Price: Negotiation
+  ! Villa 10/86 - 90 Youghal Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Harcourts - Wanaka | Price: Negotiation
+  ! 7 Bretby Court, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Harcourts - Queenstown | Price: $2,080,000 (Fixed Price)
+  ! 63 Totara Terrace, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Colliers - Wanaka | Price: Negotiation
+  ! 59 Willowridge, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Stewart Real Estate | Price: Negotiation
+  !  Paddock Lane, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | Bayleys - Arrowtown | Price: Negotiation
+  ! 33 Onslow Road, Lake Hayes Estate, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Walker & Co | Price: $2,195,000 (Code 13)
+  ! 206 Peninsula Road, Kelvin Heights, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Colliers - Queenstown | Price: $5,500,000 (Code 13)
+  ! 2.3/153 Ardmore Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Stewart Real Estate | Price: Negotiation
+  ! 33 Jack Hanley Drive, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | Bayleys - Queenstown | Price: Negotiation
+  ! 33 Essex Avenue, Arrowtown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Oliver Road | Luxury Real Estate | Price: $4,265,000 (Fixed Price)
+  ! 70 Lost Burn Road, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | Harcourts - Wanaka | Price: Negotiation
 
 ============================================================
-Comparison: 2026-12-05 vs 2026-12-06
+Comparison: 2026-12-06 vs 2026-12-08
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
