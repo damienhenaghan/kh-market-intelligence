@@ -1,25 +1,21 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-11
+Run date: 2026-12-12
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 634 (down from 635 last week, change of 1).
-Freehold listings: 322 (up from 321 last week).
+Active listings: 632 (down from 634 last week, change of 2).
+Freehold listings: 320 (down from 322 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 47 The Terraces, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Bayleys - Wanaka | Tenure: Freehold
-  + 7 Rua Street, Albert Town, Wanaka, Central Otago / Lakes District | Negotiation | Century 21 - Wanaka | Tenure: 
-  + 25 Gum Tree Track, Closeburn, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Tenure: Freehold
+  No new listings this week.
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 409/34 Red Oaks Drive, Frankton, Queenstown, Central Otago / Lakes District | $795,000 (Code 13) | Ray White - Queenstown | Was on market 276 days
-  - 225 Stone Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Ray White - Wanaka | Was on market 41 days
-  - 21D Hallenstein Street, Queenstown, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Arrowtown | Was on market 36 days
-  - 48 Orford Drive, Jacks Point, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 38 days
+  - 43 Smith Road, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 88 days
+  - Lot 1,100 Whitechapel Road, Arrow Junction, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Arrowtown | Was on market 221 days
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -27,13 +23,12 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 508 Lake Hawea - Albert Town Road, Albert Town, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Stewart Real Estate | Price: Deadline Sale
-  ! 61 Hallenstein Street, Queenstown Hill, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Colliers - Queenstown | Price: Negotiation
-  ! 11 St Just Place, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
-  ! 16 Emerald Bluffs Lane, Glendhu Bay, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Stewart Real Estate | Price: Negotiation
-  ! 36 Willowridge, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Berry Real Estate | Price: Negotiation
+  ! 84 Howden Drive, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Renexus - Manukau | Price: Negotiation
+  ! Lot 3, Speargrass Park, Speargrass Flat, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: $8,750,000 (Fixed Price)
+  ! 52 Suburb Street, Queenstown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Luxury Real Estate | Price: Negotiation
+  ! 4 Bracken Track, Closeburn, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: Negotiation
 
 ============================================================
-Comparison: 2026-12-10 vs 2026-12-11
+Comparison: 2026-12-11 vs 2026-12-12
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
