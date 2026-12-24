@@ -1,45 +1,20 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-23
+Run date: 2026-12-24
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 614 (down from 623 last week, change of 9).
-Freehold listings: 304 (down from 624 last week).
+Active listings: 613 (down from 614 last week, change of 1).
+Freehold listings: 304 (unchanged from 304 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 54 Huff Street, Queenstown Central, Queenstown, Central Otago / Lakes District | Deadline Sale | Evolv Property | Tenure: 
-  + 156 Black Rock Rise, Glendhu Bay, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Stewart Real Estate | Tenure: 
-  + 10A Wye Place, Fernhill, Queenstown, Central Otago / Lakes District | Auction | Harcourts - Queenstown | Tenure: 
-  + 17 Fox's Terrace, Arrowtown, Queenstown, Central Otago / Lakes District | Deadline Sale | Aspire Realty | Tenure: 
-  + 10 Boulder Lane, Jacks Point, Queenstown, Central Otago / Lakes District | Auction | Harcourts - Queenstown | Tenure: 
-  + 12 Longview Drive, Lake Hawea, Wanaka, Central Otago / Lakes District | Deadline Sale | Arizto | Tenure: 
-  + 29 Stonehenge Road, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Bayleys - Wanaka | Tenure: Freehold
-  + 1 Baker Grove, Wanaka, Wanaka, Central Otago / Lakes District | Deadline Sale | Century 21 - Wanaka | Tenure: 
-  + 181A Fernhill Road, Fernhill, Queenstown, Central Otago / Lakes District | Auction | Harcourts - Queenstown | Tenure: 
+  No new listings this week.
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 15 Ragan Lane, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Century 21 - Wanaka | Was on market 45 days
-  - 5C Aspen Grove, Fernhill, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 96 days
-  - 15 Caernarvon Street, Arrowtown, Queenstown, Central Otago / Lakes District | $3,315,000 (Fixed Price) | Luxury Real Estate | Was on market 54 days
-  - 50 Peninsula Road, Kelvin Heights, Queenstown, Central Otago / Lakes District | $2,595,000 (Code 13) | Colliers - Queenstown | Was on market 252 days
-  - 36 Willowridge, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Berry Real Estate | Was on market 70 days
-  - 46 Atkins Road, Lake McKay, Luggate, Wanaka, Central Otago / Lakes District | Negotiation | Harcourts - Wanaka | Was on market 62 days
-  - 37 Jones Avenue, Lower Shotover, Queenstown, Central Otago / Lakes District | $1,650,000 (Code 13) | Weka Legal and Real Estate | Was on market 76 days
-  - 17 Armidale Crescent, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 273 days
-  - Lot 5, 121 Tenby Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 95 days
-  - 5 Callaghans Creek Rise, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 27 days
-  - 35 Gibbston Back Road, Gibbston, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Arrowtown | Was on market 368 days
-  - 2326 Gibbston Highway, Gibbston, Queenstown, Central Otago / Lakes District | Negotiation | NZSIR - Queenstown | Was on market 28 days
-  - Lot 2, 39 Roses Saddle Rise, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Tall Poppy | Was on market 90 days
-  - 25 Riverslea Road, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Ray White - Wanaka | Was on market 197 days
-  - 11 Glen Dene Crescent, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | LJ Hooker - Wanaka | Was on market 54 days
-  - 9 Berry Farm Drive, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 64 days
-  - 6 Bellfield Lane, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 13 days
-  - 19 Daniels Terrace, Wanaka, Wanaka, Central Otago / Lakes District | $2,250,000 (Offers Over) | Property Brokers - Wanaka | Was on market 41 days
+  - 35 Pisa Road, Luggate, Wanaka, Central Otago / Lakes District | Negotiation | Harcourts - Wanaka | Was on market 89 days
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -47,13 +22,13 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 107/108 Butel Villa, Arrowtown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Millbrook Realty | Price: Negotiation
-  ! 103  Toms Creek Road, Gibbston, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Bayleys - Queenstown | Price: Negotiation
-  ! 131 Lakeview Terrace, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Harcourts - Wanaka | Price: Negotiation
-  ! 27B Rannoch Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: Negotiation
-  ! 4 Tuohy Lane, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Bayleys - Wanaka | Price: Negotiation
+  ! 1 Te Awa Road, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Prime Wanaka - Wanaka | Price: Negotiation
+  !  The Bay Collection, 8 Suburb Street, Queenstown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: POA
+  ! 7 Foxglove Heights, Wanaka, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Bayleys - Wanaka | Price: $6,200,000 (Fixed Price)
+  !  The Residences at Karamata Peak, Queenstown Hill, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: $4,250,000 (Fixed Price)
+  ! 10 Denniston Road, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Harcourts - Wanaka | Price: Negotiation
 
 ============================================================
-Comparison: 2026-12-22 vs 2026-12-23
+Comparison: 2026-12-23 vs 2026-12-24
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
