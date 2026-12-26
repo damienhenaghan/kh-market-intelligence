@@ -1,12 +1,12 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-25
+Run date: 2026-12-26
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 613 (unchanged from 613 last week, change of 0).
-Freehold listings: 304 (unchanged from 304 last week).
+Active listings: 612 (down from 613 last week, change of 1).
+Freehold listings: 303 (down from 304 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
@@ -14,7 +14,7 @@ NEW LISTINGS THIS WEEK
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  No listings removed this week.
+  - 281 Littles Road, Dalefield, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 238 days
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -22,9 +22,11 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 5 Kernel Loop, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Renexus - Manukau | Price: Negotiation
+  ! 13 Highfield Ridge, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
+  ! 12 Kernel Loop, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Renexus - Manukau | Price: Negotiation
+  ! 10 Pendeen Crescent, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Walker & Co | Price: $1,720,000 (Code 13)
 
 ============================================================
-Comparison: 2026-12-24 vs 2026-12-25
+Comparison: 2026-12-25 vs 2026-12-26
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
