@@ -1,20 +1,20 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-26
+Run date: 2026-12-27
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 612 (down from 613 last week, change of 1).
-Freehold listings: 303 (down from 304 last week).
+Active listings: 613 (up from 612 last week, change of 1).
+Freehold listings: 304 (up from 303 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  No new listings this week.
+  + 19 Howden Drive, Jacks Point, Queenstown, Central Otago / Lakes District | Deadline Sale | NZSIR - Queenstown | Tenure: Freehold
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 281 Littles Road, Dalefield, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 238 days
+  No listings removed this week.
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -22,11 +22,16 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 13 Highfield Ridge, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
-  ! 12 Kernel Loop, Hanley's Farm, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Renexus - Manukau | Price: Negotiation
-  ! 10 Pendeen Crescent, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Walker & Co | Price: $1,720,000 (Code 13)
+  ! 271 Frankton Road, Queenstown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Ray White - Queenstown | Price: Negotiation
+  ! 128 Hunter Road, SPEARGRASS FLAT, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Future Isles | Price: Negotiation
+  ! 9 Earnslaw Terrace, Queenstown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: Negotiation
+  ! 9 Taurus Lane, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Ray White - Queenstown | Price: $2,495,000 (Asking Price)
+  ! 160 Lower Shotover Road, Dalefield, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Negotiation
+  ! 6 Sterling Lane, Queenstown Hill, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Colliers - Queenstown | Price: Negotiation
+  ! 16 Ellesmere Avenue, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Jack's Point | Price: Negotiation
+  ! 928 Cardrona Valley Road, Cardrona, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Colliers - Wanaka | Price: Negotiation
 
 ============================================================
-Comparison: 2026-12-25 vs 2026-12-26
+Comparison: 2026-12-26 vs 2026-12-27
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
