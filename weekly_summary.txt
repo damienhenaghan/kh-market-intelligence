@@ -1,16 +1,16 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-27
+Run date: 2026-12-29
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 613 (up from 612 last week, change of 1).
-Freehold listings: 304 (up from 303 last week).
+Active listings: 613 (unchanged from 613 last week, change of 0).
+Freehold listings: 304 (unchanged from 304 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 19 Howden Drive, Jacks Point, Queenstown, Central Otago / Lakes District | Deadline Sale | NZSIR - Queenstown | Tenure: Freehold
+  No new listings this week.
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
@@ -22,16 +22,22 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 271 Frankton Road, Queenstown, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Ray White - Queenstown | Price: Negotiation
-  ! 128 Hunter Road, SPEARGRASS FLAT, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Future Isles | Price: Negotiation
-  ! 9 Earnslaw Terrace, Queenstown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: Negotiation
-  ! 9 Taurus Lane, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Ray White - Queenstown | Price: $2,495,000 (Asking Price)
-  ! 160 Lower Shotover Road, Dalefield, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Negotiation
-  ! 6 Sterling Lane, Queenstown Hill, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Colliers - Queenstown | Price: Negotiation
-  ! 16 Ellesmere Avenue, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Jack's Point | Price: Negotiation
-  ! 928 Cardrona Valley Road, Cardrona, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Colliers - Wanaka | Price: Negotiation
+  ! 1020 Frankton Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: $3,600,000 (Asking Price)
+  ! 5 McKellar Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Jack's Point | Price: Negotiation
+  ! 16 Kahiwi Drive, LOWER SHOTOVER, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | WHITEFOX - Queenstown-Lakes | Price: Negotiation
+  ! 76B Lismore Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
+  ! 3 Spring Hill Road, Kelvin Heights, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Colliers - Queenstown | Price: $4,500,000 (Fixed Price)
+  ! 39 Nichol Street, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Century 21 - Wanaka | Price: Negotiation
+  ! Lot 7/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Harcourts - Wanaka | Price: Negotiation
+  ! 94/52 Hansen Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | REMAX Revolution | Price: Negotiation
+  ! 55E Gibbston Back Road, Gibbston, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | Bayleys - Queenstown | Price: Negotiation
+  ! Lot 3/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Harcourts - Wanaka | Price: Negotiation
+  ! 19 Hackett Road, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: Negotiation
+  ! 21 Marjon Drive, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Ray White - Wanaka | Price: $2,070,000 (Asking Price)
+  ! 3 Cunninghams Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: Negotiation
+  ! 12 Carrick Lane, Lake Hayes, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Kawarau Heights | Price: $2,175,000 (Fixed Price)
 
 ============================================================
-Comparison: 2026-12-26 vs 2026-12-27
+Comparison: 2026-12-27 vs 2026-12-29
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
