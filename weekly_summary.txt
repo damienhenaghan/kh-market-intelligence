@@ -6,7 +6,7 @@ Run date: 2026-12-29
 INVENTORY
 ----------------------------------------
 Active listings: 613 (unchanged from 613 last week, change of 0).
-Freehold listings: 304 (unchanged from 304 last week).
+Freehold listings: 608 (up from 304 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
@@ -22,20 +22,23 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 1020 Frankton Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: $3,600,000 (Asking Price)
+  ! 19 Hackett Road, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | NZSIR - Queenstown | Price: Negotiation
+  ! 12 Carrick Lane, Lake Hayes, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 62 | Kawarau Heights | Price: $2,175,000 (Fixed Price)
   ! 5 McKellar Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Jack's Point | Price: Negotiation
-  ! 16 Kahiwi Drive, LOWER SHOTOVER, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | WHITEFOX - Queenstown-Lakes | Price: Negotiation
-  ! 76B Lismore Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
-  ! 3 Spring Hill Road, Kelvin Heights, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Colliers - Queenstown | Price: $4,500,000 (Fixed Price)
-  ! 39 Nichol Street, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Century 21 - Wanaka | Price: Negotiation
-  ! Lot 7/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Harcourts - Wanaka | Price: Negotiation
-  ! 94/52 Hansen Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | REMAX Revolution | Price: Negotiation
+  ! 76B Lismore Street, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Bayleys - Wanaka | Price: Negotiation
+  ! 5 Torridon Court, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Bayleys - Queenstown | Price: Deadline Sale
+  ! 94/52 Hansen Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | REMAX Revolution | Price: Negotiation
   ! 55E Gibbston Back Road, Gibbston, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 91 | Bayleys - Queenstown | Price: Negotiation
-  ! Lot 3/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Harcourts - Wanaka | Price: Negotiation
-  ! 19 Hackett Road, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: Negotiation
+  ! 7 McKerrow Place, Fernhill, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Queenstown | Price: Negotiation
+  ! 3 Spring Hill Road, Kelvin Heights, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Colliers - Queenstown | Price: $4,500,000 (Fixed Price)
   ! 21 Marjon Drive, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Ray White - Wanaka | Price: $2,070,000 (Asking Price)
-  ! 3 Cunninghams Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | NZSIR - Queenstown | Price: Negotiation
-  ! 12 Carrick Lane, Lake Hayes, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Kawarau Heights | Price: $2,175,000 (Fixed Price)
+  ! 16 Kahiwi Drive, LOWER SHOTOVER, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | WHITEFOX - Queenstown-Lakes | Price: Negotiation
+  ! 481 Camp Hill Road, Hawea Flat, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Prime Wanaka - Wanaka | Price: $2,195,000 (Fixed Price)
+  ! 39 Nichol Street, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Century 21 - Wanaka | Price: Negotiation
+  ! 3 Cunninghams Drive, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | NZSIR - Queenstown | Price: Negotiation
+  ! Lot 7/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Harcourts - Wanaka | Price: Negotiation
+  ! 1020 Frankton Road, Frankton, Queenstown, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Bayleys - Queenstown | Price: $3,600,000 (Asking Price)
+  ! Lot 3/81 West Meadows Dr, Matuhituhi Subdivision, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 61 | Harcourts - Wanaka | Price: Negotiation
 
 ============================================================
 Comparison: 2026-12-27 vs 2026-12-29
