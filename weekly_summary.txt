@@ -1,20 +1,20 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-30
+Run date: 2026-12-31
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 613 (unchanged from 613 last week, change of 0).
-Freehold listings: 304 (down from 608 last week).
+Active listings: 612 (down from 613 last week, change of 1).
+Freehold listings: 303 (down from 304 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
-  + 13 Puninga Lane, Luggate, Wanaka, Central Otago / Lakes District | Deadline Sale | Prime Wanaka - Wanaka | Tenure: Freehold
+  No new listings this week.
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 5 Top Paddock Lane, Jacks Point, Queenstown, Central Otago / Lakes District | Negotiation | Bayleys - Queenstown | Was on market 258 days
+  - 30C Chalmers Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 56 days
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -22,13 +22,9 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 2 Preston Drive, Arrowtown, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Walker & Co | Price: $2,595,000 (Code 13)
-  ! 14 Hicks Road, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Colliers - Queenstown | Price: Negotiation
-  ! 29-37 Tailrace Rise, Arthurs Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | IQNZ | Price: $575,000 (Code 13)
-  ! 14 Kahiwi Drive, Lower Shotover, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | NZSIR - Queenstown | Price: Negotiation
-  ! 2/495 Frankton Road, Queenstown Central, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | One Agency - The Property Specialists | Price: $1,295,000 (Code 13)
+  ! 98 Jacks Point Rise, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Colliers - Queenstown | Price: $3,275,000 (Fixed Price)
 
 ============================================================
-Comparison: 2026-12-29 vs 2026-12-30
+Comparison: 2026-12-30 vs 2026-12-31
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
