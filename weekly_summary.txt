@@ -1,12 +1,12 @@
 ============================================================
 KAWARAU HEIGHTS — MARKET INTELLIGENCE SUMMARY
-Run date: 2026-12-31
+Run date: 2027-01-01
 ============================================================
 
 INVENTORY
 ----------------------------------------
-Active listings: 612 (down from 613 last week, change of 1).
-Freehold listings: 303 (down from 304 last week).
+Active listings: 612 (unchanged from 612 last week, change of 0).
+Freehold listings: 303 (unchanged from 303 last week).
 
 NEW LISTINGS THIS WEEK
 ----------------------------------------
@@ -14,7 +14,7 @@ NEW LISTINGS THIS WEEK
 
 REMOVED SINCE LAST WEEK (sold or withdrawn)
 ----------------------------------------
-  - 30C Chalmers Street, Wanaka, Wanaka, Central Otago / Lakes District | Negotiation | Bayleys - Wanaka | Was on market 56 days
+  No listings removed this week.
 
 PRICE REDUCTIONS
 ----------------------------------------
@@ -22,9 +22,10 @@ PRICE REDUCTIONS
 
 DAYS ON MARKET FLAGS
 ----------------------------------------
-  ! 98 Jacks Point Rise, Jacks Point, Queenstown, Central Otago / Lakes District | crossed 90 days | DOM now: 90 | Colliers - Queenstown | Price: $3,275,000 (Fixed Price)
+  ! 101 Mount Iron Drive, Wanaka, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Bayleys - Wanaka | Price: Negotiation
+  ! 18 Sarges Way, Lake Hawea, Wanaka, Central Otago / Lakes District | crossed 60 days | DOM now: 60 | Harcourts - Wanaka | Price: Negotiation
 
 ============================================================
-Comparison: 2026-12-30 vs 2026-12-31
+Comparison: 2026-12-31 vs 2027-01-01
 Database: /home/runner/work/kh-market-intelligence/kh-market-intelligence/listings.db
 ============================================================
